@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <rect width="600" height="500" fill="#1f5f6b"/>
+  <circle cx="560" cy="40" r="140" fill="#7fd1c7" fill-opacity="0.12"/>
+  <circle cx="40" cy="480" r="110" fill="#7fd1c7" fill-opacity="0.08"/>
+  <rect x="40" y="48" width="56" height="6" fill="#7fd1c7"/>
+  <text x="40" y="92" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#7fd1c7">PUBLICATION · 2026</text>
+  <text font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff"><tspan x="40" y="166">A multimodal GeoAI approach to</tspan><tspan x="40" y="199">combining text with</tspan><tspan x="40" y="233">spatiotemporal features for</tspan><tspan x="40" y="267">relevance classification of</tspan><tspan x="40" y="301">social media posts in disaster</tspan><tspan x="40" y="334">response</tspan></text>
+  <text x="40" y="450" font-family="Poppins, Arial, sans-serif" font-size="20" font-style="italic" fill="#ffffff" fill-opacity="0.85">Big Earth Data</text>
+</svg>

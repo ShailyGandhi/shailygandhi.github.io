@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <rect width="600" height="500" fill="#25553a"/>
+  <circle cx="560" cy="40" r="140" fill="#a6d98c" fill-opacity="0.12"/>
+  <circle cx="40" cy="480" r="110" fill="#a6d98c" fill-opacity="0.08"/>
+  <rect x="40" y="48" width="56" height="6" fill="#a6d98c"/>
+  <text x="40" y="92" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#a6d98c">PUBLICATION · 2025</text>
+  <text font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff"><tspan x="40" y="182">A multimodal approach</tspan><tspan x="40" y="216">combining wearable sensors and</tspan><tspan x="40" y="250">point of view videos to</tspan><tspan x="40" y="284">evaluate stress in urban</tspan><tspan x="40" y="318">cycling</tspan></text>
+  <text x="40" y="450" font-family="Poppins, Arial, sans-serif" font-size="20" font-style="italic" fill="#ffffff" fill-opacity="0.85">ACM Trans. Spatial Algorithms and Systems</text>
+</svg>

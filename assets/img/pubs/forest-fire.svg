@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <rect width="600" height="500" fill="#5a3d22"/>
+  <circle cx="560" cy="40" r="140" fill="#e6c08a" fill-opacity="0.12"/>
+  <circle cx="40" cy="480" r="110" fill="#e6c08a" fill-opacity="0.08"/>
+  <rect x="40" y="48" width="56" height="6" fill="#e6c08a"/>
+  <text x="40" y="92" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#e6c08a">PUBLICATION · 2014</text>
+  <text font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff"><tspan x="40" y="211">Automatization of Forest Fire</tspan><tspan x="40" y="250">Detection Using Geospatial</tspan><tspan x="40" y="289">Technique</tspan></text>
+  <text x="40" y="450" font-family="Poppins, Arial, sans-serif" font-size="20" font-style="italic" fill="#ffffff" fill-opacity="0.85">Open Journal of Forestry</text>
+</svg>

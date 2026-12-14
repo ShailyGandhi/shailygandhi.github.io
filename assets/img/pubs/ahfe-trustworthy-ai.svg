@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <rect width="600" height="500" fill="#4a2f66"/>
+  <circle cx="560" cy="40" r="140" fill="#cfa6ec" fill-opacity="0.12"/>
+  <circle cx="40" cy="480" r="110" fill="#cfa6ec" fill-opacity="0.08"/>
+  <rect x="40" y="48" width="56" height="6" fill="#cfa6ec"/>
+  <text x="40" y="92" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#cfa6ec">PUBLICATION · 2026</text>
+  <text font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff"><tspan x="40" y="192">Trustworthy AI Literacy in</tspan><tspan x="40" y="230">Primary Education: A Human-</tspan><tspan x="40" y="270">Centred Learning and</tspan><tspan x="40" y="308">Measurement Design</tspan></text>
+  <text x="40" y="450" font-family="Poppins, Arial, sans-serif" font-size="20" font-style="italic" fill="#ffffff" fill-opacity="0.85">IHSED 2026, AHFE Open Access</text>
+</svg>

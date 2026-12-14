@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <rect width="600" height="500" fill="#25553a"/>
+  <circle cx="560" cy="40" r="140" fill="#a6d98c" fill-opacity="0.12"/>
+  <circle cx="40" cy="480" r="110" fill="#a6d98c" fill-opacity="0.08"/>
+  <rect x="40" y="48" width="56" height="6" fill="#a6d98c"/>
+  <text x="40" y="92" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#a6d98c">PUBLICATION · 2026</text>
+  <text font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff"><tspan x="40" y="192">Understanding the influence of</tspan><tspan x="40" y="230">urban characteristics on</tspan><tspan x="40" y="270">cyclists&#x27; stress measured</tspan><tspan x="40" y="308">through wearable sensors</tspan></text>
+  <text x="40" y="450" font-family="Poppins, Arial, sans-serif" font-size="20" font-style="italic" fill="#ffffff" fill-opacity="0.85">Environment and Planning B</text>
+</svg>

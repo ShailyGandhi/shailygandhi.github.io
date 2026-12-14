@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <rect width="600" height="500" fill="#1f5f6b"/>
+  <circle cx="560" cy="40" r="140" fill="#7fd1c7" fill-opacity="0.12"/>
+  <circle cx="40" cy="480" r="110" fill="#7fd1c7" fill-opacity="0.08"/>
+  <rect x="40" y="48" width="56" height="6" fill="#7fd1c7"/>
+  <text x="40" y="92" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#7fd1c7">PUBLICATION · 2025</text>
+  <text font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff"><tspan x="40" y="192">Few-Shot Learning for</tspan><tspan x="40" y="230">Relevance Classification of</tspan><tspan x="40" y="270">Textual Social Media Posts in</tspan><tspan x="40" y="308">Disaster Response</tspan></text>
+  <text x="40" y="450" font-family="Poppins, Arial, sans-serif" font-size="20" font-style="italic" fill="#ffffff" fill-opacity="0.85">CARMA 2025</text>
+</svg>
